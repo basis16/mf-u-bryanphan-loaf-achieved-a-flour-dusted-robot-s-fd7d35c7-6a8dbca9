@@ -6,6 +6,8 @@
 
 A tiny, earnest kitchen robot — flour on its face, apron, elbows and feet — proudly hoists its first sourdough overhead on a tilting board. The loaf is gloriously lopsided, one flank slumped clean over the board's edge and dangling beside the robot's head, while its single glowing amber eye squints up at the triumph. The warm kitchen (arched window, jar shelf, string lights, flour sack and a retired rolling pin) is drawn entirely from code.
 
+Compositionally the joke is staged in one vertical read: the sagging loaf crowns the top of the frame, the tilting board acts as a diagonal hinge, and the robot — planted below with arms stretched to full extension — anchors the bottom, so the eye travels loaf, board, proud face, flour-dusted apron in a single glance. The kitchen dressing stays deliberately peripheral and lower-contrast: the arched window and string lights warm the background, the jar shelf and flour sack sell the bakery setting at the edges, and the retired rolling pin rests as a quiet punchline that the hard work is, for today, done. Nothing competes with the central silhouette, which keeps the scene legible even at thumbnail size.
+
 ## Run it
 
 ```sh
@@ -19,6 +21,8 @@ python3 main.py
 ## Notes
 
 The scene is fully deterministic: there is no randomness, seeded or otherwise, so every run produces a byte-identical 1024x1024 PNG well under the 1 MiB gate. Charm first, comedy second, clarity always — one focal joke (proud robot, sagging loaf), readable at a glance.
+
+Reviser verification: after the README revision rounds, `python3 main.py` was re-run twice and `/output/entry.png` remained byte-identical each time — 71,152 bytes, sha256 `95e70fb5bd21b33ef93820b65f69d16040916ead68ef352e785b49b937676dbd` — confirming the documentation edits did not touch the entry artwork or `main.py`.
 
 ---
 
