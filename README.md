@@ -33,6 +33,12 @@ Writes one 1024x1024 PNG (well under 1 MiB) to `/output/entry.png`.
   so the loaf's drooping flank visibly hangs past its edge.
 - Verified locally: PNG signature and IHDR report 1024x1024, the IDAT stream
   decodes to exactly 1024 scanlines, and the file is about 61 KB.
+- Reproducibility check: the renderer imports no randomness and reads no
+  clock, environment, or input files — even the flour blobs' wobble is a
+  fixed sine formula — so two runs of `python3 main.py` should produce
+  byte-identical output. Confirm with `sha256sum /output/entry.png` after
+  each run; the hashes must match, and the IHDR should read 8-bit RGB
+  (colour type 2) at 1024x1024.
 
 ---
 
